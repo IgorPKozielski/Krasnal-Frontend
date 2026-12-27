@@ -210,7 +210,8 @@ const photos = Array.from({ length: 10 }, (_, index) => {
 const books = import.meta.glob("./assets/abstrakty*.pdf", {
   eager: true, import: "default", query: "?url&no-inline",
 });
-const book = books["./assets/abstrakty.pdf"];
+const bookOral = books["./assets/abstrakty-ustne.pdf"];
+const bookPoster = books["./assets/abstrakty-postery.pdf"];
 
 function jump(target) {
   const panel = document.getElementById("ka26-" + target);
@@ -314,9 +315,39 @@ export default function Archive2026() {
         ))}
       </div>
       <Schedule />
-      {book && <a className="ka-book" href={book} target="_blank" rel="noopener noreferrer">
-        Książka abstraktów 2026 (PDF) ↗
-      </a>}
+      {(bookOral || bookPoster) && (
+  <div className="ka-books-section">
+    <h3>Książki abstraktów</h3>
+
+    <div className="ka-books">
+
+      {bookOral && (
+        <a
+          className="ka-book"
+          href={bookOral}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Prezentacje ustne
+          <span>PDF ↗</span>
+        </a>
+      )}
+
+      {bookPoster && (
+        <a
+          className="ka-book"
+          href={bookPoster}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Sesja posterowa
+          <span>PDF ↗</span>
+        </a>
+      )}
+
+    </div>
+  </div>
+)}
       <div id="ka26-wycieczki">
         <h3>Wycieczki</h3>
         <div className="ka-trips">

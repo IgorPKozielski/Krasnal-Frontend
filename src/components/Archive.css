@@ -333,3 +333,59 @@
   background: #20353f;
   border-color: #20353f;
 }
+/* Książki abstraktów */
+
+.ka .ka-books {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.ka .ka-books .ka-book {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+
+  width: 280px;
+  margin: 0;
+  padding: 18px 22px;
+
+  background: linear-gradient(135deg, #0f6d66, #1e8c79);
+  color: white;
+  border-radius: 12px;
+
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+
+  box-shadow: 0 5px 15px rgba(15, 109, 102, 0.18);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ka .ka-books .ka-book:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 22px rgba(15, 109, 102, 0.3);
+}
+
+.ka .ka-books .ka-book span {
+  padding: 4px 9px;
+  background: rgba(255, 255, 255, 0.18);
+  border-radius: 6px;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+@media (max-width: 650px) {
+  .ka .ka-books {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .ka .ka-books .ka-book {
+    width: 100%;
+    max-width: 320px;
+  }
+}
