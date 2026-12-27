@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KRASNAL · Podgląd archiwum</title>
+  <style>body{margin:0;background:#e1ecea}</style>
+</head>
+<body>
+  <main id="root"></main>
+  <script type="module">
+    import {createElement} from "react";
+    import {createRoot} from "react-dom/client";
+    import Archive from "./src/components/Archive.jsx";
+    createRoot(document.getElementById("root")).render(createElement(Archive));
+  </script>
+</body>
+</html>

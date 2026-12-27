@@ -1,0 +1,335 @@
+.ka {
+  --ink:#102833; --teal:#086f67; --line:#d6e5e2;
+  width:min(1120px,94%); margin:0 auto; padding:56px 0;
+  color:var(--ink); font:16px/1.55 "Segoe UI",Arial,sans-serif;
+  text-align:left; overflow-wrap:anywhere; scroll-margin-top:100px;
+}
+.ka *, .ka *::before, .ka *::after {box-sizing:border-box}
+.ka :focus-visible {outline:3px solid #d02b79;outline-offset:3px}
+.ka h2,.ka h3 {text-align:center;line-height:1.2;color:var(--ink);font-weight:750}
+.ka h2 {font-size:clamp(26px,4vw,36px);margin:0 0 30px}
+.ka h2::after {content:"";display:block;width:60px;height:4px;background:var(--teal);margin:14px auto;border-radius:4px}
+.ka h3 {font-size:clamp(21px,3vw,26px);margin:42px 0 22px}
+.ka .ka-body>h3:first-child {margin-top:0}
+.ka .ka-edition {background:white;border-radius:18px;box-shadow:0 8px 26px #0e34351a;margin-bottom:16px}
+.ka summary {cursor:pointer;list-style:none}
+.ka summary::-webkit-details-marker {display:none}
+.ka summary::after {content:"+";font:400 25px/1 Arial}
+.ka details[open]>summary::after {content:"−"}
+.ka .ka-edition>summary,.ka .ka-fold>summary {
+  display:flex;align-items:center;gap:14px;padding:22px 4%;font-size:18px;
+  font-weight:700;border-radius:16px;background:linear-gradient(115deg,#20353f,#0d1d25);color:white
+}
+.ka .ka-edition>summary strong {font-size:clamp(19px,3vw,25px)}
+.ka .ka-edition>summary span {font-weight:400;font-size:15px;color:#d4e6e5}
+.ka .ka-edition>summary::after,.ka .ka-fold>summary::after {margin-left:auto}
+.ka .ka-edition[open]>summary {border-radius:16px 16px 0 0}
+.ka .ka-body {padding:clamp(16px,4vw,42px)}
+.ka .ka-body [id] {scroll-margin-top:110px}
+.ka .ka-people,.ka .ka-trips,.ka .ka-logos,.ka .ka-photos {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.ka .ka-people {align-items:start}
+.ka .ka-people details,.ka .ka-trips a,.ka .ka-logos a {border:1px solid var(--line);border-radius:14px;padding:18px;background:#fff}
+.ka .ka-people summary {display:grid;gap:10px;text-align:center;justify-items:center}
+.ka .ka-people summary::after,.ka .ka-trips strong {color:var(--teal)}
+.ka .ka-people img {width:102px;height:102px;object-fit:cover;object-position:50% 25%;border-radius:50%}
+.ka .ka-people span,.ka .ka-people p,.ka .ka-trips span {font-size:15px;line-height:1.55;color:#38525a}
+.ka .ka-people p {margin:14px 0 0}
+.ka .ka-days {display:flex;gap:6px}
+.ka .ka-plan button {cursor:pointer;font:inherit;border:0;margin:0;box-shadow:none}
+.ka .ka-days button {flex:1;min-width:0;padding:12px 0;border-radius:10px;background:#e8f2f0;color:#12534e;font-size:clamp(11px,2.4vw,15px);font-weight:700}
+.ka .ka-days button[aria-pressed=true],.ka .ka-book {background:var(--teal);color:white}
+.ka .ka-plan ol {list-style:none;margin:12px 0;padding:0}
+.ka .ka-plan li {display:grid;grid-template-columns:126px 1fr;gap:10px;padding:14px 8px;border-bottom:1px solid var(--line)}
+.ka .ka-plan li>span:first-child {font-variant-numeric:tabular-nums;font-weight:600}
+.ka .ka-plan li button,.ka .ka-plan li a {background:none;padding:0;text-align:left;color:var(--teal);font-weight:650;justify-self:start;text-decoration:underline;text-underline-offset:3px}
+.ka .ka-book {display:block;width:fit-content;margin:24px auto;padding:12px 18px;border-radius:10px;text-decoration:none}
+.ka .ka-trips {grid-template-columns:repeat(2,minmax(0,1fr))}
+.ka .ka-trips a {display:flex;flex-direction:column;gap:8px;text-decoration:none}
+.ka .ka-trips img,.ka .ka-photos img {display:block;width:100%;aspect-ratio:2/1;border-radius:9px;object-fit:cover}
+.ka .ka-fold {margin-top:26px}
+.ka .ka-fold>summary {background:#e5f2ee;color:var(--teal);border-radius:12px;padding:15px 20px}
+.ka .ka-fold>summary~* {margin-top:18px;max-width:100%}
+.ka .ka-fold img {max-width:100%}
+.ka .ka-logos {grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.ka .ka-logos img {display:block;width:100%;height:72px;object-fit:contain}
+.ka .ka-photos img {aspect-ratio:4/3}
+.ka summary:hover,.ka .ka-days button:hover,.ka .ka-trips a:hover,.ka .ka-logos a:hover {box-shadow:0 0 0 2px #128176}
+@media(max-width:760px) {
+  .ka .ka-people,.ka .ka-trips {grid-template-columns:1fr}
+  .ka .ka-logos,.ka .ka-photos {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ka .ka-days span {display:block}
+  .ka .ka-edition>summary {display:grid;grid-template-columns:1fr auto;gap:0 8px;padding:16px 20px}
+  .ka .ka-edition>summary::after {grid-column:2;grid-row:1/3}
+  .ka .ka-plan li {grid-template-columns:1fr;gap:2px;font-size:15px}
+  .ka .ka-logos a {padding:10px}
+}
+
+/* μForFiz – KRASNAL 2026 */
+.ka #ka26-mikroforfiz .microforfiz-section {
+  padding: 42px 24px;
+  background: #f7f9f9;
+  border-radius: 16px;
+}
+
+.ka #ka26-mikroforfiz .microforfiz-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Nagłówek */
+
+.ka #ka26-mikroforfiz .microforfiz-header {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.ka #ka26-mikroforfiz .microforfiz-header h2 {
+  margin: 0 0 25px;
+  font-size: 52px;
+  font-weight: 700;
+  color: #06283a;
+}
+
+.ka #ka26-mikroforfiz .microforfiz-logo {
+  display: block;
+  width: min(100%, 310px);
+  height: auto;
+  margin: 0 auto 24px;
+  border-radius: 12px;
+}
+
+.ka #ka26-mikroforfiz .microforfiz-intro {
+  max-width: 850px;
+  margin: 0 auto;
+  font-size: 19px;
+  line-height: 1.65;
+  color: #274554;
+}
+
+
+/* Tekst + prowadzący */
+
+.ka #ka26-mikroforfiz .microforfiz-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(230px, 30%);
+  gap: 36px;
+  align-items: start;
+}
+
+
+/* Opis */
+
+.ka #ka26-mikroforfiz .microforfiz-description {
+  font-size: 17px;
+  line-height: 1.7;
+  color: #203b49;
+}
+
+.ka #ka26-mikroforfiz .microforfiz-label {
+  display: inline-block;
+  margin-bottom: 12px;
+  padding: 7px 14px;
+  border-radius: 999px;
+
+  background: #b6d80b;
+  color: #06283a;
+
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.ka #ka26-mikroforfiz .microforfiz-description h3 {
+  text-align: left;
+  font-weight: 700;
+  margin: 0 0 24px;
+  font-size: 34px;
+  line-height: 1.2;
+  color: #06283a;
+}
+
+.ka #ka26-mikroforfiz .microforfiz-description p {
+  margin: 0 0 18px;
+}
+
+
+/* Kafelki tematów */
+
+.ka #ka26-mikroforfiz .microforfiz-topics {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin-top: 30px;
+}
+
+.ka #ka26-mikroforfiz .microforfiz-topic {
+  padding: 16px 18px;
+
+  background: white;
+  border: 1px solid #dde7e9;
+  border-left: 5px solid #b6d80b;
+  border-radius: 10px;
+
+  font-weight: 600;
+  color: #143747;
+}
+
+
+/* Prowadzący */
+
+.ka #ka26-mikroforfiz .microforfiz-speaker {
+  width: min(100%, 288px);
+  justify-self: center;
+  overflow: hidden;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 10px 35px rgba(0, 25, 40, 0.1);
+}
+
+.ka #ka26-mikroforfiz .microforfiz-photo-wrapper {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  max-height: 360px;
+  overflow: hidden;
+}
+
+.ka #ka26-mikroforfiz .microforfiz-photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  /* To ucina nadmiar ściany nad głową */
+  object-position: center 68%;
+}
+
+.ka #ka26-mikroforfiz .microforfiz-speaker-info {
+  padding: 18px 16px 21px;
+}
+
+.ka #ka26-mikroforfiz .microforfiz-speaker-info span {
+  display: block;
+  margin-bottom: 5px;
+
+  color: #729000;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.ka #ka26-mikroforfiz .microforfiz-speaker-info h3 {
+  text-align: left;
+  font-weight: 700;
+  margin: 0 0 7px;
+  font-size: 27px;
+  color: #06283a;
+}
+
+.ka #ka26-mikroforfiz .microforfiz-speaker-info p {
+  margin: 0;
+  line-height: 1.5;
+  color: #536a75;
+}
+.ka #ka26-mikroforfiz .microforfiz-audience {
+  margin-top: 26px !important;
+}
+
+
+/* =========================
+   TELEFON
+   ========================= */
+
+@media (max-width: 850px) {
+
+  .ka #ka26-mikroforfiz .microforfiz-section {
+    padding: 32px 18px;
+    scroll-margin-top: 80px;
+
+  }
+
+  .ka #ka26-mikroforfiz .microforfiz-header {
+    margin-bottom: 40px;
+  }
+
+  .ka #ka26-mikroforfiz .microforfiz-header h2 {
+    font-size: 38px;
+  }
+
+.ka #ka26-mikroforfiz .microforfiz-logo {
+  width: min(100%, 280px);
+}
+
+  .ka #ka26-mikroforfiz .microforfiz-intro {
+    font-size: 17px;
+  }
+
+  .ka #ka26-mikroforfiz .microforfiz-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .ka #ka26-mikroforfiz .microforfiz-description h3 {
+  text-align: left;
+  font-weight: 700;
+    font-size: 28px;
+  }
+
+  .ka #ka26-mikroforfiz .microforfiz-topics {
+    grid-template-columns: 1fr;
+  }
+
+  .ka #ka26-mikroforfiz .microforfiz-speaker {
+    max-width: 264px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .ka #ka26-mikroforfiz .microforfiz-photo-wrapper {
+    max-height: 330px;
+  }
+
+  .ka #ka26-mikroforfiz .microforfiz-photo {
+    object-position: center 67%;
+  }
+}
+
+
+@media (max-width: 500px) {
+  .ka #ka26-mikroforfiz .microforfiz-speaker {
+    max-width: 232px;
+  }
+
+  .ka #ka26-mikroforfiz .microforfiz-section {
+    padding: 26px 12px;
+  }
+
+  .ka #ka26-mikroforfiz .microforfiz-header h2 {
+    font-size: 32px;
+  }
+
+  .ka #ka26-mikroforfiz .microforfiz-description {
+    font-size: 16px;
+  }
+
+  .ka #ka26-mikroforfiz .microforfiz-description h3 {
+  text-align: left;
+  font-weight: 700;
+    font-size: 25px;
+  }
+
+  .ka #ka26-mikroforfiz .microforfiz-photo-wrapper {
+    max-height: 290px;
+    height: auto;
+  }
+}
+
+/* Ciemne tło dla WPPT i KFD */
+.ka .ka-logos a[href*="wppt.pwr.edu.pl"],
+.ka .ka-logos a[href*="kfd.pwr.edu.pl"] {
+  background: #20353f;
+  border-color: #20353f;
+}

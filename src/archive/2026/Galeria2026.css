@@ -1,0 +1,223 @@
+.ka #ka26-galeria .ka26-gallery {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: clamp(8px, 1.4vw, 16px);
+}
+.ka .ka26-gallery > * {
+  display: grid;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: 12px;
+  position: relative;
+  background: #eff6f4;
+}
+.ka .ka26-gallery .ka26-empty {
+  place-content: center;
+  justify-items: center;
+  gap: 6px;
+  border: 1px dashed #85aaa4;
+  color: #285d59;
+  font-size: 15px;
+  font-weight: 600;
+}
+.ka .ka26-gallery svg { color: #14776c; }
+.ka .ka26-gallery img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.ka .ka26-gallery a:hover { outline: 2px solid #086f67; }
+@media (max-width: 760px) {
+  .ka #ka26-galeria .ka26-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+/* =========================
+   MINIATURY
+   ========================= */
+
+.ka .ka26-thumbnail {
+  border: none;
+  padding: 0;
+  cursor: zoom-in;
+  transition: box-shadow 0.25s ease;
+}
+
+.ka .ka26-thumbnail img {
+  transition: transform 0.35s ease;
+}
+
+.ka .ka26-thumbnail:hover img {
+  transform: scale(1.08);
+}
+
+.ka .ka26-thumbnail:hover {
+  box-shadow: 0 6px 20px rgba(0, 40, 50, 0.25);
+}
+
+
+/* =========================
+   LIGHTBOX
+   ========================= */
+
+.ka #ka26-galeria .ka26-lightbox {
+  position: fixed;
+  inset: 0;
+
+  width: 100vw;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+
+  margin: 0;
+  padding: 0;
+  border: none;
+  overflow: hidden;
+
+  background: transparent;
+}
+
+.ka26-lightbox[open] {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ka26-lightbox::backdrop {
+  background: rgba(3, 15, 23, 0.93);
+  backdrop-filter: blur(7px);
+}
+
+body:has(.ka26-lightbox[open]) {
+  overflow: hidden;
+}
+
+.ka .ka26-lightbox .ka26-full-photo {
+  display: block;
+
+  width: auto;
+  height: auto;
+  max-width: 85vw;
+  max-height: 83dvh;
+
+  object-fit: contain;
+  border-radius: 12px;
+
+  box-shadow: 0 20px 70px rgba(0, 0, 0, 0.45);
+}
+
+
+/* =========================
+   STRZAŁKI I ZAMYKANIE
+   ========================= */
+
+.ka26-lightbox button {
+  position: absolute;
+  z-index: 2;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 54px;
+  height: 54px;
+  padding: 0;
+
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 50%;
+
+  color: white;
+  font-family: Arial, sans-serif;
+  font-size: 40px;
+  line-height: 1;
+
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.ka26-lightbox button:hover {
+  background: #0f766e;
+}
+
+.ka26-arrow {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.ka26-prev {
+  left: 25px;
+}
+
+.ka26-next {
+  right: 25px;
+}
+
+.ka26-lightbox .ka26-close {
+  top: 24px;
+  right: 25px;
+  font-size: 34px;
+}
+
+
+/* Licznik zdjęć */
+
+.ka26-counter {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  padding: 7px 20px;
+
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 999px;
+
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+
+/* =========================
+   TELEFON
+   ========================= */
+
+@media (max-width: 760px) {
+
+  .ka .ka26-lightbox .ka26-full-photo {
+    max-width: 96vw;
+    max-height: 76dvh;
+    border-radius: 8px;
+  }
+
+  .ka26-lightbox button {
+    width: 44px;
+    height: 44px;
+    font-size: 34px;
+  }
+
+  .ka26-arrow {
+    top: auto;
+    bottom: 20px;
+    transform: none;
+  }
+
+  .ka26-prev {
+    left: 24px;
+  }
+
+  .ka26-next {
+    right: 24px;
+  }
+
+  .ka26-lightbox .ka26-close {
+    top: 16px;
+    right: 16px;
+  }
+
+  .ka26-counter {
+    bottom: 23px;
+  }
+}
